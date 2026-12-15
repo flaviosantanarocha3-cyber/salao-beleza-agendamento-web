@@ -1,0 +1,1074 @@
+/* ============================================================
+   STYLE.CSS — BELEZA & ESTILO
+ 
+   ============================================================ */
+
+/* ==================== VARIÁVEIS DE CORES ==================== */
+
+:root {
+  --rosa: #e30b5c;
+  --rosa-claro: #ef1566;
+  --rosa-escuro: #d40854;
+  --rosa-seta: #c00348;
+  --rosa-bolinha: #b60445;
+  --rosa-rotulo: #ff75a8;
+  --rosa-antigo: #c98a8e;
+  --rosa-antigo-claro: #d9a7a0;
+  --amarelo: #ffdf00;
+  --preto: #0d0a0b;
+  --preto-total: #000000;
+  --branco: #ffffff;
+  --branco-gelo: #fffdfc;
+  --off-white: #f7ecea;
+  --texto-claro: #f8f6f9;
+  --texto-suave: #d6d0d9;
+  --texto-cinza: #9e98a2;
+  --marrom: #241416;
+  --painel-claro: #1b181d;
+  --painel-escuro: #121013;
+  --painel-meio: #151317;
+  --fundo-contato: #121113;
+  --fundo-rodape: #0e0d0f;
+  --fundo-mapa: #181619;
+}
+
+/* ==================== BASE ==================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* blocos de body unificados em um so seletor */
+body {
+  background-color: var(--preto);
+  color: var(--branco);
+  overflow-x: hidden;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* titulos globais em serifa */
+.hero-titulo,
+h1,
+h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* blocos de video unificados em um so seletor (a ultima declaracao
+   de cada propriedade repetida mantem o mesmo resultado de antes) */
+video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(50%);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==================== HEADER / NAV ==================== */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background-color: rgba(13, 10, 11, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201, 138, 142, 0.24);
+}
+
+nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* logo em serifa espacada, com flor decorativa */
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--branco);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.logo::first-letter {
+  color: var(--rosa);
+}
+
+.logo:hover {
+  color: var(--rosa);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--branco);
+  text-decoration: none;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* traco rosa que aparece sob o link (igual ao HOME do LUXE) */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--rosa);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--off-white);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* botao hamburguer (boxicons) */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: var(--rosa);
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ==================== HERO ==================== */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 128px 0 80px;
+  overflow: hidden;
+}
+
+/* brilho rose vindo da direita, como a luz da foto do LUXE */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 640px;
+  padding: 0 24px;
+  z-index: 5;
+}
+
+/* titulo gigante em serifa caixa alta */
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+  line-height: 72px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--off-white);
+}
+
+.hero-titulo {
+  color: var(--branco);
+}
+
+.destaque-texto {
+  color: var(--rosa);
+}
+
+/* segunda linha do titulo em rosa rose */
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 88px;
+  height: 4px;
+  margin-top: 24px;
+  background: var(--rosa);
+  border-radius: 4px;
+}
+
+.hero p {
+  margin-top: 24px;
+  font-size: 16px;
+  line-height: 32px;
+  font-weight: 300;
+  color: var(--branco);
+  max-width: 480px;
+}
+
+.container-video {
+  background-color: #f1dedb;
+  background-image: url("/assets/img/poster.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.video-hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.video-hero.video-pronto {
+  opacity: 1;
+}
+/* botao principal com brilho de luz no hover */
+.cta-button {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+  padding: 16px 40px;
+  border-radius: 8px;
+  background: var(--rosa);
+  color: var(--branco);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 14px 34px rgba(227, 11, 92, 0.25);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.cta-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.24),
+    rgba(255, 255, 255, 0.04)
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.cta-button:hover {
+  transform: translateY(1px);
+  box-shadow: 0 18px 42px rgba(227, 11, 92, 0.38);
+}
+
+.cta-button:hover::before {
+  opacity: 1;
+}
+
+.cta-button:active {
+  box-shadow: 0 10px 24px rgba(227, 11, 92, 0.26);
+}
+
+.cta-button:active::before {
+  opacity: 0.8;
+}
+
+/* ==================== SECTIONS ==================== */
+
+section {
+  padding: 96px 0;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 48px;
+  color: var(--branco);
+}
+
+/* ==================== SERVIÇOS ==================== */
+
+.services {
+  background-color: var(--preto-total);
+  color: var(--marrom);
+  position: relative;
+  z-index: 10;
+}
+
+.services .section-title {
+  color: var(--branco);
+}
+
+/* traco rosa embaixo do titulo */
+.services .section-title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin-top: 16px;
+  background: linear-gradient(
+    90deg,
+    var(--rosa-antigo) 0%,
+    var(--rosa-antigo-claro) 25%,
+    var(--rosa) 65%
+  );
+  border-radius: 4px;
+}
+
+/* ---------- paineis escuros (estilo compartilhado) ---------- */
+
+/* moldura, radius e sombra repetidos no card, painel de contato e mapa */
+.service-card,
+.contato-painel,
+.mapa {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- cards ---------- */
+.service-card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: linear-gradient(
+    160deg,
+    var(--painel-claro) 0%,
+    var(--painel-escuro) 100%
+  );
+  overflow: hidden;
+  transition:
+    border-color 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+/* Reflexo de luz difusa no topo ao passar o mouse */
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    420px circle at 50% 0%,
+    rgba(227, 11, 92, 0.16),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.service-card:hover {
+  border-color: rgba(227, 11, 92, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 24px 50px rgba(0, 0, 0, 0.6),
+    0 0 28px rgba(227, 11, 92, 0.12);
+}
+
+.service-card:hover::after {
+  opacity: 1;
+}
+
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  filter: brightness(0.88) contrast(1.04);
+  transition:
+    filter 0.5s ease,
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card:hover img {
+  filter: brightness(1.02) contrast(1.06);
+  transform: scale(1.02);
+}
+
+/* Cards sem imagem: linha de luz fina e centralizada no topo */
+.service-card:not(:has(img))::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--rosa), transparent);
+  opacity: 0.75;
+  transition: opacity 0.4s ease;
+}
+
+.service-card:not(:has(img)):hover::before {
+  opacity: 1;
+}
+
+.service-card h3 {
+  position: relative;
+  z-index: 1;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 21px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  color: var(--texto-claro);
+  transition: color 0.35s ease;
+}
+
+.service-card:hover h3 {
+  color: var(--branco);
+}
+
+.service-meta {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--amarelo);
+}
+
+.service-card p:not(.service-meta) {
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--branco);
+  flex: 1;
+}
+
+/* botao agendar dos cards com brilho deslizante */
+.btn-agendar {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  margin-top: auto;
+  padding: 13px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(227, 11, 92, 0.45);
+  background: linear-gradient(
+    180deg,
+    rgba(227, 11, 92, 0.2) 0%,
+    rgba(227, 11, 92, 0.1) 100%
+  );
+  color: var(--branco);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-agendar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-agendar:hover {
+  border-color: rgba(255, 117, 168, 0.75);
+  background: linear-gradient(
+    180deg,
+    var(--rosa-claro) 0%,
+    var(--rosa-escuro) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    0 10px 24px rgba(227, 11, 92, 0.32);
+}
+
+.btn-agendar:hover::before {
+  left: 140%;
+}
+
+.btn-agendar:active {
+  transform: scale(0.99);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- navegacao do carrossel ---------- */
+
+.services-swiper {
+  padding-bottom: 56px;
+  position: relative;
+}
+
+.services .swiper-button-prev,
+.services .swiper-button-next {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 90%;
+  border-radius: 50%;
+  background-color: var(--rosa);
+  color: var(--branco-gelo);
+  transition: background-color 0.3s ease;
+}
+
+.services .swiper-button-prev:hover,
+.services .swiper-button-next:hover {
+  background-color: var(--rosa-seta);
+  transform: translateY(1px);
+}
+
+.services .swiper-button-prev::after,
+.services .swiper-button-next::after {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.services .swiper-pagination-bullet {
+  background-color: var(--rosa-seta);
+  opacity: 0.32;
+}
+
+.services .swiper-pagination-bullet-active {
+  background-color: var(--rosa-bolinha);
+  opacity: 1;
+  width: 24px;
+  border-radius: 8px;
+}
+
+/* ==================== CONTATO (escuro) ==================== */
+
+.contato {
+  padding: 88px 0;
+  background-color: var(--fundo-contato);
+}
+
+.contato .titulo-secao {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 600;
+  color: var(--branco);
+  margin-bottom: 40px;
+}
+
+.contato .titulo-secao::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin-top: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--rosa), rgba(227, 11, 92, 0.2));
+}
+
+.contato-conteudo {
+  display: flex;
+  align-items: stretch;
+  gap: 28px;
+}
+
+.contato-painel {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px;
+  background: linear-gradient(
+    160deg,
+    var(--painel-claro) 0%,
+    var(--painel-meio) 100%
+  );
+}
+
+.contato-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.contato-rotulo {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rosa-rotulo);
+}
+
+.contato-texto {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--branco);
+}
+
+.contato-texto i {
+  font-size: 20px;
+  color: var(--rosa);
+  flex-shrink: 0;
+}
+
+.contato-nota {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contato-nota i {
+  font-size: 18px;
+  color: var(--amarelo);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.contato-nota p {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--amarelo);
+}
+
+.contato-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+/* botao principal do painel de contato com brilho deslizante */
+.botao-agendar {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 17px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(
+    180deg,
+    var(--rosa-claro) 0%,
+    var(--rosa-escuro) 100%
+  );
+  color: var(--branco);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 12px 28px rgba(0, 0, 0, 0.45),
+    0 8px 24px rgba(227, 11, 92, 0.28);
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    filter 0.35s ease,
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reflexo de luz suave que desliza ao passar o mouse */
+.botao-agendar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.botao-agendar:hover {
+  border-color: rgba(255, 255, 255, 0.34);
+  filter: brightness(1.06);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 16px 34px rgba(0, 0, 0, 0.55),
+    0 0 26px rgba(227, 11, 92, 0.38);
+}
+
+.botao-agendar:hover::before {
+  left: 140%;
+}
+
+/* Resposta tátil imediata ao clicar/pressionar */
+.botao-agendar:active {
+  transform: scale(0.99);
+  filter: brightness(0.96);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.35),
+    0 6px 16px rgba(227, 11, 92, 0.22);
+}
+
+.link-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--texto-suave);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.link-whatsapp:hover {
+  border-color: rgba(255, 117, 168, 0.45);
+  background-color: rgba(227, 11, 92, 0.08);
+  color: var(--branco);
+}
+
+.link-whatsapp:active {
+  transform: scale(0.99);
+}
+
+.botao-agendar i,
+.link-whatsapp i {
+  font-size: 18px;
+  transition: transform 0.35s ease;
+}
+
+.botao-agendar:hover i {
+  transform: translateX(2px);
+}
+
+.mapa {
+  flex: 1.25 1 480px;
+  min-height: 380px;
+  overflow: hidden;
+  background-color: var(--fundo-mapa);
+  transition: border-color 0.4s ease;
+}
+
+.mapa:hover {
+  border-color: rgba(227, 11, 92, 0.35);
+}
+
+.mapa iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+  filter: invert(92%) hue-rotate(180deg) contrast(88%) brightness(86%);
+  transition: filter 0.45s ease;
+}
+
+.mapa:hover iframe {
+  filter: invert(92%) hue-rotate(180deg) contrast(94%) brightness(95%);
+}
+
+::selection {
+  background-color: var(--rosa);
+  color: var(--branco);
+}
+
+/* ==================== RODAPÉ ==================== */
+
+.rodape {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  text-align: center;
+
+  padding: 28px 0;
+  background-color: var(--fundo-rodape);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.rodape-direitos {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--texto-cinza);
+}
+
+.rodape-assinatura {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rosa);
+}
+
+/* ==================== RESPONSIVO ==================== */
+
+@media (max-width: 991px) {
+  .hero h1 {
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .section-title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .mapa iframe {
+    height: 320px;
+  }
+}
+
+@media (max-width: 860px) {
+  .contato-conteudo {
+    flex-direction: column;
+  }
+
+  .mapa,
+  .mapa iframe {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* menu desktop some, entra o hamburguer */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 24px;
+    background-color: rgba(13, 10, 11, 0.97);
+    border-bottom: 1px solid rgba(201, 138, 142, 0.24);
+  }
+
+  .nav-links.ativo {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .hero {
+    padding-top: 112px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  section {
+    padding: 64px 0;
+  }
+
+  .services-swiper {
+    padding-bottom: 48px;
+  }
+
+  .services .swiper-button-prev,
+  .services .swiper-button-next {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .rodape-conteudo {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .mapa iframe {
+    height: 256px;
+  }
+}
+
+/* blocos de 480px unificados em um so media query */
+@media (max-width: 480px) {
+  .contato {
+    padding: 64px 0;
+  }
+
+  .contato .titulo-secao {
+    font-size: 26px;
+    line-height: 34px;
+    margin-bottom: 28px;
+  }
+
+  .contato-painel {
+    padding: 22px;
+    gap: 16px;
+  }
+
+  .contato-texto {
+    font-size: 15px;
+  }
+
+  .logo {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .service-card img {
+    height: 160px;
+  }
+}
+
+/* ==================== BOTAO FLUTUANTE (mobile) ==================== */
+
+.btn-flutuante {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 60;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, var(--rosa-claro), var(--rosa-escuro));
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(227, 11, 92, 0.45);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease;
+}
+
+.btn-flutuante i {
+  font-size: 20px;
+}
+
+.btn-flutuante:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(227, 11, 92, 0.6);
+}
+
+.btn-flutuante:active {
+  transform: scale(0.96);
+}
+
+@media (max-width: 768px) {
+  .btn-flutuante {
+    display: inline-flex;
+  }
+}

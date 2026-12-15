@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beleza &amp; Estilo - Salão de Beleza e Manicure</title>
+
+    <!-- SEO Básico e Aparência no Navegador -->
+    <meta
+      name="description"
+      content="Beleza & Estilo: salão de beleza especializado em manicure, pedicure, esmaltação em gel, alongamento de unhas, blindagem e spa dos pés. Agende seu horário online em poucos cliques."
+    />
+    <meta
+      name="keywords"
+      content="salão de beleza, manicure, pedicure, esmaltação em gel, alongamento de unhas, manutenção de gel, blindagem de unhas, spa dos pés, nail designer, agendamento online, Beleza e Estilo"
+    />
+    <meta name="author" content="Beleza & Estilo" />
+    <meta name="theme-color" content="#f1dedb" />
+
+    <!-- Favicon (ícone na aba do navegador e celular) -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/icone/favicon.ico"
+    />
+
+    <!-- Open Graph (WhatsApp, Instagram, Facebook, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Beleza & Estilo" />
+    <meta
+      property="og:title"
+      content="Beleza & Estilo - Salão de Beleza e Manicure"
+    />
+    <meta
+      property="og:description"
+      content="Cuidado, elegância e acabamento impecável para suas unhas. Confira nossos serviços e agende seu horário online."
+    />
+    <meta property="og:url" content="https://seusite.com.br/" />
+    <meta
+      property="og:image"
+      content="https://seusite.com.br/assets/img/capa-compartilhamento.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Beleza & Estilo - Salão de Beleza e Manicure"
+    />
+    <meta
+      name="twitter:description"
+      content="Cuidado, elegância e acabamento impecável para suas unhas. Confira nossos serviços e agende seu horário online."
+    />
+    <meta
+      name="twitter:image"
+      content="https://seusite.com.br/assets/img/capa-compartilhamento.jpg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/geral.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/section.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="#home" class="logo">Beleza &amp; Estilo</a>
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+        <div class="menu-toggle" aria-label="Abrir menu">
+          <i class="bx bx-menu"></i>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <video
+        class="hero-video"
+        id="heroVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="assets/img/poster.webp"
+      ></video>
+
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-titulo">
+            Unhas <span class="destaque-texto">Impecáveis</span> e Visual
+            <span class="destaque-texto">em Dia</span>
+          </h1>
+          <p>
+            Manicure, pedicure e cuidados de beleza com hora marcada e sem
+            espera.
+          </p>
+          <a href="#services" class="cta-button">Ver Serviços e Agendar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Serviços e Horários</h2>
+        <div class="swiper services-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/UManicure Tradicional-comprimida.webp"
+                  alt="Manicure Tradicional"
+                />
+                <h3>01-Manicure Tradicional</h3>
+                <p class="service-meta">Tempo: 45 min • Valor: R$ 35,00</p>
+                <p class="conteudo-card">
+                  Cutilagem, corte, lixamento e esmaltação comum
+                </p>
+                <!-- 1. Manicure Tradicional -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/manicure-tradicional"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Pedicure Tradicional-comprimida.webp"
+                  alt="Pedicure Tradicional"
+                />
+                <h3>02-Pedicure Tradicional</h3>
+                <p class="service-meta">Tempo: 45 min • Valor: R$ 40,00</p>
+                <p>Cuidados para os pés, lixamento leve e esmaltação comum.</p>
+                <!-- 2. Pedicure Tradicional -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/pedicure-tradicional"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Combo Pé e Mão-comprimida.webp"
+                  alt="Combo Pé e Mão"
+                />
+                <h3>03-Pé e Mão</h3>
+                <p class="service-meta">Tempo: 1h30 • Valor: R$ 70,00</p>
+                <p>Manicure e pedicure realizadas no mesmo atendimento.</p>
+                <!-- 3. Combo Pé e Mão -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/combo-pe-e-mao"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Esmaltação em Gel-comprimida.webp"
+                  alt="Esmaltação em Gel"
+                />
+                <h3>04-Esmaltação em Gel</h3>
+                <p class="service-meta">Tempo: 1h • Valor: R$ 65,00</p>
+                <p>
+                  Esmalte com secagem em cabine LED para maior brilho e
+                  durabilidade.
+                </p>
+                <!-- 4. Esmaltação em Gel -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/esmaltacao-em-gel"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Alongamento de Unhaso_-comprimida.webp"
+                  alt="Alongamento de Unhas"
+                />
+                <h3>05-Alongamento de Unhas</h3>
+                <p class="service-meta">Tempo: 2h15 • Valor: R$ 140,00</p>
+                <p>
+                  Alongamento em gel ou fibra de vidro para comprimento e
+                  resistência.
+                </p>
+                <!-- 5. Alongamento de Unhas -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/alongamento-de-unhas"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Manutenção Gel𝒍.webp"
+                  alt="Manutenção Gel"
+                />
+                <h3>06-Manutenção Unhas</h3>
+                <p class="service-meta">Tempo: 1h30 • Valor: R$ 95,00</p>
+                <p>
+                  Retoque, nivelamento e nova esmaltação das unhas alongadas.
+                </p>
+                <!-- 6. Manutenção Gel -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/manutencao-gel"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Spa dos Pés-comprimida.webp"
+                  alt="Spa dos Pés"
+                />
+                <h3>07-Spa dos Pés</h3>
+                <p class="service-meta">Tempo: 50 min • Valor: R$ 55,00</p>
+                <p>
+                  Esfoliação, hidratação profunda e massagem relaxante nos pés.
+                </p>
+                <!-- 7. Spa dos Pés -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/spa-dos-pes"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="service-card">
+                <img
+                  src="assets/img/Blindagem de Unhas-comprimida.webp"
+                  alt="Blindagem de Unhas"
+                />
+                <h3>08-Blindagem de Unhas</h3>
+                <p class="service-meta">Tempo: 1h • Valor: R$ 75,00</p>
+                <p>
+                  Camada de gel sobre a unha natural que evita quebras e
+                  prolonga o esmalte.
+                </p>
+                <!-- 8. Blindagem de Unhas -->
+                <button
+                  type="button"
+                  class="btn-agendar"
+                  data-cal-link="projetos.webdemo123/blindagem-de-unhas"
+                  data-cal-config='{"layout":"month_view"}'
+                >
+                  Agendar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contact">
+      <div class="container">
+        <h2 class="titulo-secao">Localização e Horários</h2>
+
+        <div class="contato-conteudo">
+          <div class="contato-painel">
+            <div class="contato-grupo">
+              <span class="contato-rotulo">Endereço</span>
+              <p class="contato-texto">
+                <i class="icone-s-contato"
+                  ><img src="assets/icone/localizar.webp" width="30" alt=""
+                /></i>
+                Rua Exemplo, 123 - Centro
+              </p>
+            </div>
+
+            <div class="contato-grupo">
+              <span class="contato-rotulo">Horário de Atendimento</span>
+              <p class="contato-texto">
+                <i class="icone-s-contato"
+                  ><img width="30" src="assets/icone/relogio.webp" alt=""
+                /></i>
+                Terça a Sábado: 09h às 19h
+              </p>
+            </div>
+
+            <div class="contato-nota">
+              <i class="icone-s-contato">
+                <img width="30" src="assets/icone/exclamacao.webp" alt=""
+              /></i>
+              <p>Tolerância de 15 min • Pix, cartão e dinheiro</p>
+            </div>
+
+            <div class="contato-acoes">
+              <button
+                type="button"
+                class="btn-agendar"
+                data-cal-link="projetos.webdemo123"
+                data-cal-config='{"layout":"month_view"}'
+              >
+                Agendar Horário
+              </button>
+
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-whatsapp"
+              >
+                <i class="icone-s-contato">
+                  <img width="30" src="assets/icone/ista.webp" alt=""
+                /></i>
+                Instagram
+              </a>
+
+              <a
+                href="https://wa.me/5500000000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-whatsapp"
+              >
+                <i class="icone-s-contato">
+                  <img width="30" src="assets/icone/zap.webp" alt=""
+                /></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="mapa">
+            <iframe
+              src="https://www.google.com/maps?q=Avenida+Brasil+1200,+Centro,+Ibirá,+SP&output=embed"
+              loading="lazy"
+              title="Mapa do salão"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="rodape">
+      <div class="container rodape-conteudo">
+        <p class="rodape-direitos">
+          &copy; 2026 Flavio Santana. Todos os direitos reservados.
+        </p>
+        <span class="rodape-assinatura">Estúdio &bull; Agendamento Online</span>
+      </div>
+    </footer>
+
+    <a
+      href="#services"
+      class="btn-flutuante"
+      data-cal-link="projetos.webdemo123"
+      data-cal-config='{"layout":"month_view"}'
+    >
+      <i class="bx bx-calendar-check"></i> Agendar
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+    <script>
+      (function (C, A, L) {
+        const p = function (a, ar) {
+          a.q.push(ar);
+        };
+        const d = C.document;
+        C.Cal =
+          C.Cal ||
+          function () {
+            const cal = C.Cal;
+            const ar = arguments;
+            if (!cal.loaded) {
+              cal.ns = {};
+              cal.q = cal.q || [];
+              const script = d.createElement("script");
+              script.src = A;
+              script.async = true;
+              d.head.appendChild(script);
+              cal.loaded = true;
+            }
+            if (ar[0] === L) {
+              const api = function () {
+                p(api, arguments);
+              };
+              const namespace = ar[1];
+              api.q = api.q || [];
+              if (typeof namespace === "string") {
+                cal.ns[namespace] = cal.ns[namespace] || api;
+                p(cal.ns[namespace], ar);
+                p(cal, ["initNamespace", namespace]);
+              } else {
+                p(cal, ar);
+              }
+              return;
+            }
+            p(cal, ar);
+          };
+      })(window, "https://app.cal.com/embed/embed.js", "init");
+
+      Cal("init", { origin: "https://app.cal.com" });
+
+      Cal("ui", {
+        theme: "light",
+        hideEventTypeDetails: false,
+        layout: "month_view",
+      });
+    </script>
+  </body>
+</html>
