@@ -1,93 +1,68 @@
-# Hi 👋, I'm Herbert Souza
+# 💅 Beleza & Estilo — Landing Page & Agendamento Online
 
-🚀 **Senior Software Engineer | JavaScript & .NET Specialist**  
-🇧🇷 Brazil
+Landing page responsiva criada para um salão de beleza e estúdio de unhas, pensada para apresentar os serviços com clareza e facilitar o agendamento online pelo celular ou computador sem depender de troca de mensagens manual.
 
-I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
-I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
+O projeto reúne **8 serviços integrados ao modal do Cal.com**, carrossel interativo com **Swiper.js**, animações suaves com **ScrollReveal**, informações de atendimento, mapa do Google Maps e botões de contato rápido.
 
-I also create content and share knowledge on **software development, SaaS, and tech entrepreneurship**.
+---![alt text](image.png)
 
----
+## ✨ O Que o Projeto Faz
 
-## 🌐 Where to find me
-
-<p align="left">
-  <a href="https://github.com/herbertcarnaubadesouza">
-    <img src="https://img.shields.io/badge/GitHub-HERBERTCARNAUBADESOUZA-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://instagram.com/oreidosites">
-    <img src="https://img.shields.io/badge/Instagram-@OREIDOSITES-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.tiktok.com/@oreidosites">
-    <img src="https://img.shields.io/badge/TikTok-@OREIDOSITES-000000?style=for-the-badge&logo=tiktok" />
-  </a>
-  <a href="https://www.youtube.com/@oreidosites">
-    <img src="https://img.shields.io/badge/YouTube-O%20REI%20DO%20SITES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-</p>
+- **Apresentação com vídeo de fundo:** abertura em tela cheia com vídeo em loop, imagem de apoio (`poster.webp`) caso a mídia demore a carregar e botão direto para a seção de serviços.
+- **Catálogo interativo de 8 serviços:** cada card exibe tempo estimado, valor e descrição do procedimento, com botão **Agendar** que abre o calendário correspondente no Cal.com:
+  1. **Manicure Tradicional** — `45 min • R$ 35,00` (cutilagem, corte, lixamento e esmaltação comum)
+  2. **Pedicure Tradicional** — `45 min • R$ 40,00` (cuidados para os pés, lixamento leve e esmaltação comum)
+  3. **Combo Pé e Mão** — `1h30 • R$ 70,00` (manicure e pedicure no mesmo atendimento)
+  4. **Esmaltação em Gel** — `1h • R$ 65,00` (secagem em cabine LED para maior brilho e durabilidade)
+  5. **Alongamento de Unhas** — `2h15 • R$ 140,00` (alongamento em gel ou fibra de vidro)
+  6. **Manutenção Unhas** — `1h30 • R$ 95,00` (retoque, nivelamento e nova esmaltação)
+  7. **Spa dos Pés** — `50 min • R$ 55,00` (esfoliação, hidratação profunda e massagem relaxante)
+  8. **Blindagem de Unhas** — `1h • R$ 75,00` (camada de gel sobre a unha natural para evitar quebras)
+- **Agendamento funcionando no carrossel em loop:** inclui tratamento via delegação de clique no JavaScript para que os botões de agendamento funcionem normalmente mesmo nos slides duplicados pelo loop do Swiper.
+- **Localização, regras e contato rápido:** exibe endereço, horário de funcionamento, política de tolerância, formas de pagamento, mapa interativo do Google Maps, links para Instagram e WhatsApp e botão flutuante de agendamento.
+- **Preparado para compartilhamento:** conta com meta tags de SEO, Open Graph e Twitter Cards para exibir título, descrição e capa ao enviar o link no WhatsApp ou redes sociais.
 
 ---
 
-## 🧠 What I do
+## 🛠️ Tecnologias e Integrações
 
-- 🏗️ SaaS & High-scale systems
-- ⚡ Performance optimization
-- 🧩 Clean architecture & system design
-- 🔐 Secure APIs & authentication
-- 💳 Payments, subscriptions & business logic
-- 🤖 Automation & integrations
-- 📊 Dashboards & analytics
-- 🎓 Teaching & mentoring developers
+### Front-end
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
 
-## 🛠️ Tech Stack
+### Bibliotecas e Serviços Integrados
 
-### Frontend
+![Swiper](https://img.shields.io/badge/Swiper.js-6332F6?style=for-the-badge&logo=swiper&logoColor=white)
+![ScrollReveal](https://img.shields.io/badge/ScrollReveal-181717?style=for-the-badge)
+![Boxicons](https://img.shields.io/badge/Boxicons-0088CC?style=for-the-badge)
+![Cal.com](https://img.shields.io/badge/Cal.com-111827?style=for-the-badge)
+![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss)
-![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components)
+### Versionamento e Publicação
 
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
 
 ---
 
-## 📊 GitHub Stats
+## 📁 Estrutura de Pastas
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herbertcarnaubadesouza&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herbertcarnaubadesouza&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🚀 Philosophy
-
-> _"Code is not just about solving problems.  
-> It's about building solutions that scale, last, and generate real value."_
-
----
-
-⭐ If you like my work, consider starring a repository  
-🤝 Always open to collaborations, partnerships, and cool ideas
+```text
+├── index.html          # Estrutura da página, serviços, contato e integração do Cal.com
+├── script.js           # Carregamento de vídeo, menu mobile, Swiper, ScrollReveal e modal Cal.com
+├── style.css           # Variáveis de cor e estilos base/layout
+├── css/                # Arquivos de estilo modulares por seção e responsividade
+│   ├── geral.css
+│   ├── header.css
+│   ├── hero.css
+│   ├── section.css
+│   ├── footer.css
+│   └── responsive.css
+└── assets/             # Mídias e ícones do projeto
+    ├── icone/
+    ├── img/
+    └── video/
+```
