@@ -28,7 +28,11 @@
 }
 
 @media (max-width: 768px) {
-  /* menu desktop some, entra o hamburguer */
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
   .nav-links {
     display: none;
     position: absolute;
@@ -75,6 +79,10 @@
 }
 
 @media (max-width: 640px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
   .rodape-conteudo {
     flex-direction: column;
     text-align: center;
@@ -104,7 +112,11 @@
 }
 
 /* blocos de 480px unificados em um so media query */
-@media (max-width: 480px) {
+@media (max-width: 480px), (max-width: 360px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
   .contato {
     padding: 64px 0;
   }
