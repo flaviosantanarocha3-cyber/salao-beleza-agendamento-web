@@ -221,3 +221,18 @@ document.addEventListener("click", (evento) => {
     });
   }
 });
+
+const CACHE_NAME = "beleza-estilo-v1";
+const ARQUIVOS_PARA_CACHE = ["./", "./index.html"];
+
+self.addEventListener("install", (evento) => {
+  evento.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(ARQUIVOS_PARA_CACHE)),
+  );
+});
+
+self.addEventListener("fetch", (evento) => {
+  evento.respondWith(
+    fetch(evento.request).catch(() => caches.match(evento.request)),
+  );
+});
