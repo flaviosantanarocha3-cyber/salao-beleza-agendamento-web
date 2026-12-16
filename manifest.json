@@ -1,13 +1,13 @@
 {
   "name": "Beleza & Estilo - Agendamento Online",
   "short_name": "Beleza & Estilo",
-  "description": "Catálogo de serviços e agendamento online em tempo real.",
+  "description": "Agende seu horário de manicure e pedicure online de forma rápida e prática.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0d0a0b",
-  "theme_color": "#0d0a0b",
+  "theme_color": "#eb259d",
   "orientation": "portrait",
   "icons": [
     {
@@ -22,5 +22,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "lang": "pt-BR"
 }
